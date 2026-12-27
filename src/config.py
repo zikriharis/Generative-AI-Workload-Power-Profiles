@@ -50,7 +50,7 @@ CV_FOLDS = 5
 # Target columns
 TARGET_MEAN_POWER = "mean_power[W]"
 TARGET_PEAK_POWER = "peak_power[W]"
-PRIMARY_TARGET = TARGET_MEAN_POWER  # Main prediction target
+PRIMARY_TARGET = TARGET_PEAK_POWER  # Main prediction target
 
 # ============================================================================
 # Feature Sets

@@ -1,0 +1,23 @@
+artifact_path: file:c:/Users/zikri/OneDrive/Desktop/WQD 7003- Data Analytics/project/Generative-AI-Workload-Power-Profiles/notebooks/mlruns/1/models/m-b1246fce5d9c4e469e924f0511f4af85/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.10.0
+    skops_trusted_types: null
+mlflow_version: 3.19.0
+model_id: m-b1246fce5d9c4e469e924f0511f4af85
+model_size_bytes: 21026
+model_uuid: m-b1246fce5d9c4e469e924f0511f4af85
+prompts: null
+run_id: 7a7b2f6dc6e641fd91292dbbd4e653eb
+utc_time_created: '2026-12-27 08:05:43.907662'
