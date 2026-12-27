@@ -61,7 +61,6 @@ V1_NUMERICAL_FEATURES = [
     "max_output_tokens",
     "request_rate",
     "num_prompts",
-    "execution_time_seconds",
     "num_nodes",
 ]
 
@@ -71,6 +70,7 @@ V1_CATEGORICAL_FEATURES = [
 
 # V2: V1 + power trace statistical features (used for improved model)
 V2_EXTRA_NUMERICAL_FEATURES = [
+    "execution_time_seconds",
     "power_std",
     "power_skew",
     "power_kurtosis",
